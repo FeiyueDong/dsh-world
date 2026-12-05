@@ -5,9 +5,10 @@ lib/
 *.tgz
 /artifacts/
 
-# Track experiment reports and data under docs/test.
+# Track experiment reports and Fork development docs.
 /docs/*
 !/docs/test/
+!/docs/development/
 __pycache__/
 
 # Local scratch (patch scripts, probes)
